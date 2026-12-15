@@ -157,6 +157,10 @@ If the device boot-loops or becomes unresponsive after a failed update:
 
 Built on [Moon Firmware](https://github.com/Next-Flip/Moon-Firmware), which is built on [Official Flipper Zero Firmware](https://github.com/flipperdevices/flipperzero-firmware).
 
+## Community
+
+Questions and ideas are welcome in this project's thread in [The Abyss](https://discord.gg/TGh8Ww2acj), my Discord server for cybersecurity, geopolitics, elections and privacy.
+
 ---
 
 ### Disclaimer
